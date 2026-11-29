@@ -168,7 +168,15 @@ public class ArraySequentialCollection<E> implements SequentialCollection<E>{
     }
 
     /**
-     * Helper Methods - Index validation
+     * Diagnostic method - Returns capacity size
+     * @return int
+     */
+    public int capacity() {
+        return elements.length;
+    }
+
+    /**
+     * Helper Methods - Invariant validation
      * @param index
      */
     private void checkElementIndex(int index) {
