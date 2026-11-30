@@ -199,7 +199,6 @@ public class ArraySequentialCollection<E> implements SequentialCollection<E>{
      * @param index
      * @return element
      */
-    @SuppressWarnings("unchecked")
     private E elementAt(int index) {
         return (E) elements[index];
     }
